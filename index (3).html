@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Abhay Sharma, full-stack developer</title>
+<meta name="claude:search" content="Personal portfolio of Abhay Sharma, a full-stack web developer. It shows projects, skills, background and contact links on one scrolling page with a light and dark theme.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5ff;--card:#fff;--ink:#141233;--mute:#56547a;--a:#4f35e8;--on:#fff;--hi:#c9f26b;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#100e26;--card:#1b1940;--ink:#efeefc;--mute:#b3b0d6;--a:#a99bff;--on:#141233}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#100e26;--card:#1b1940;--ink:#efeefc;--mute:#b3b0d6;--a:#a99bff;--on:#141233}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 Sora,system-ui,sans-serif}
+a{color:inherit} .w{max-width:1000px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:2}
+header .w{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding-block:14px}
+header b{margin-right:auto} header a{text-decoration:none;font-size:.9rem}
+button{font:inherit;font-size:.9rem;background:var(--card);color:var(--ink);border:0;border-radius:99px;padding:8px 14px;cursor:pointer}
+.hero{padding-block:80px}
+h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.08;font-weight:800;letter-spacing:-.04em;max-width:13ch}
+.hero p{max-width:50ch;color:var(--mute);margin:24px 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{background:var(--card);color:var(--ink);border-radius:99px;padding:12px 24px;text-decoration:none;font-weight:600;font-size:1rem}
+.btn.p{background:var(--a);color:var(--on)}
+h2{font-size:2rem;letter-spacing:-.03em;margin:56px 0 24px}
+.g{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+article,.g>div{background:var(--card);border-radius:24px;padding:28px}
+.big{grid-column:1/-1;background:var(--a);color:var(--on)}
+.big h3{font-size:2.4rem}
+.t{font-weight:600;margin:4px 0 10px}
+article ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:18px}
+li{font-size:.8rem} article li{border:1px solid;border-radius:99px;padding:2px 12px}
+.end{background:var(--hi);color:#141233;border-radius:28px;padding:40px 28px;margin-block:64px 32px}
+.end h2{margin:0 0 20px} .end .btn{background:#fff;color:#141233}
+a:focus-visible,button:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+@media(max-width:640px){.g{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="w"><b>Abhay Sharma</b><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a><button id="th" type="button">Change theme</button></div></header>
+<main class="w">
+<div class="hero"><h1>I build web apps from screen to database.</h1>
+<p>I’m Abhay, a computer science student in Mathura who works with React, Node.js and MongoDB. I like making tools that help people find work and solve problems together.</p>
+<div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<section id="work"><h2>Selected work</h2><div class="g"><article class="big"><h3>HireHub</h3><p class="t">Hiring, from posting to offer</p><p>Recruiters post jobs and follow applications. Job seekers build a profile and track where they stand, each from their own dashboard.</p><ul><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul></article><article class=""><h3>SamadhanSetu</h3><p class="t">Real problems, shared work</p><p>Citizens raise societal problems, and student teams, institutions and industry professionals take them on and track progress.</p><ul><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul></article><article class=""><h3>ShopEase</h3><p class="t">A storefront that fits any screen</p><p>Browse by category, open a product and add it to your cart.</p><ul><li>React</li><li>JavaScript</li><li>HTML5</li><li>Tailwind</li></ul></article></div></section>
+<section id="skills"><h2>What I work with</h2><div class="g"><div><h3>Interfaces</h3><p>React.js, JavaScript, HTML5, CSS3, Bootstrap</p></div><div><h3>Servers and data</h3><p>Node.js, Express.js, REST APIs, MongoDB, JWT, role-based access</p></div><div><h3>Shipping</h3><p>Git, GitHub, Postman, npm, Vercel, Render, AWS EC2</p></div><div><h3>Foundations</h3><p>Python, OOP, DBMS, operating systems, networks</p></div></div></section>
+<section id="about"><h2>About me</h2><p>I’m studying B.Tech Computer Science and Engineering at Sanskriti University (2023 to 2027, CGPA 7.44). Away from the keyboard I enjoy debating and public speaking, with several debate wins and second places in presentation and English-speaking contests. I also cleared the UPSC NDA written exam on my first attempt in 2023.</p></section>
+<section id="contact" class="end"><h2>Let’s work together</h2><div class="btns"><a class="btn" href="mailto:darkharness363@gmail.com">Email me</a><button class="btn" id="cp" type="button">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/abhay-sharma-500343293" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Abhay-551" target="_blank" rel="noopener">GitHub</a></div></section>
+</main>
+<script>
+const r=document.documentElement;
+document.getElementById('th').onclick=()=>{const d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
+const c=document.getElementById('cp');
+c.onclick=()=>navigator.clipboard.writeText('darkharness363@gmail.com').then(()=>c.textContent='Email address copied',()=>c.textContent='darkharness363@gmail.com');
+</script></body></html>
